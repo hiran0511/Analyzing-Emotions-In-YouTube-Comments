@@ -1,0 +1,26 @@
+
+{%include "aheader.html" %}
+
+<center>
+<h3>Dataset Analysis Results</h3><p><br>
+
+	<table id="tab" width="70%">
+	<tr>
+		<td> <pre>{{ txt }}</pre>
+	</tr>
+</table>
+
+
+
+<br>
+  <h4><b>Head of Dataset</h1>
+        <!-- Render the table passed from Flask -->
+        <div class="table-responsive">
+            {{ head | safe }}
+        </div>
+<br>
+
+ <img src="data:image/png;base64,{{ graph }}" alt="Bar Graph" width="700">
+
+
+{%include "footer.html" %}

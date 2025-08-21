@@ -1,0 +1,29 @@
+
+{%include "aheader.html" %}
+
+<center>
+<h3>Classification Results</h3><p><br>
+<table width="100%" id="tab" border>
+<tr><th><b>Classification Model<th><b>Accuracy
+<th><b>Precision
+<th><b>Recall
+<th><b>Testset
+
+
+
+{%  for d in data %}
+
+<tr><td><center>{{d[0]}}<td>{{d[1]}}<td>{{d[2]}}<td>{{d[3]}}<td>{{d[4]}}
+
+
+
+
+{% endfor %}
+</table>
+<br>
+<br>
+
+ <img src="data:image/png;base64,{{ graph }}" alt="Bar Graph" width="700">
+
+
+{%include "footer.html" %}

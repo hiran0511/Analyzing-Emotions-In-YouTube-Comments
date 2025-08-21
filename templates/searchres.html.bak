@@ -1,0 +1,35 @@
+{%include "uheader.html" %}
+
+ <h3 class="title-style">Crawl Comments </h3>
+ <p>Get video comments from youtube</p>
+ <br><br>
+
+<center>
+<table width="60%">
+ <tr>
+	<td><h4><b>{{ title }}</h4><br>
+ <a href="https://www.youtube.com/watch?v={{url}}"><img src="{{ img }}" alt="Image" style="width:400px;height:250px;"></a></td>
+ 
+ <td>
+
+ 
+
+
+ </table><br><br>
+<table id="tab" width="90%">
+<tr><th colspan=3>Reviews 
+     {% for item in data %}
+            <tr><td>{{loop.index}}<td>{{ item[1] }}
+        {% endfor %}
+
+</table>
+
+<form action="sentiresults" method="post">
+				<input type="hidden" name="id" value="{{id}}">
+                     <button class="btn btn-style mt-5">Sentiment Analysis</button>
+				</form>
+
+
+
+
+{%include "footer.html" %}

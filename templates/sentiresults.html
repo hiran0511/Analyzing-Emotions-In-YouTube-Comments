@@ -1,0 +1,31 @@
+{%include "uheader.html" %}
+
+ <h3 class="title-style">Sentiment Results </h3>
+ <p>Check video comments with sentiment results</p>
+ <br><br>
+
+<center>
+<table width="100%">
+ <tr>
+	<td><h4><b>{{ title }}</h4><br>
+ <a href="https://www.youtube.com/watch?v={{url}}"><img src="{{ img }}" alt="Image" style="width:400px;height:250px;"></a></td>
+ 
+ <td>
+
+ 
+ <img src="data:image/png;base64,{{ graph }}" alt="Bar Graph" style="width:500px;" >
+
+
+
+
+ </table><br><br>
+<table id="tab" width="100%">
+<tr><th colspan=3>Reviews with sentiment results
+     {% for item in data %}
+            <tr><td>{{loop.index}}<td>{{ item[1] }}<td>{{ item[3] }}</li>
+        {% endfor %}
+
+</table>
+
+
+{%include "footer.html" %}

@@ -1,0 +1,41 @@
+{%include "uheader.html" %}
+
+
+<h3 class="title-style">Sentiment Analysis on Youtube Video Comments </h3>
+
+
+
+
+
+			  {% if msg %}
+
+		<script>alert('Invalid Video ID or the Comments off for the video')</script>
+
+    {% endif %}
+
+
+<form action="searchaction" method="post"  class="signin-form">
+
+       <div class="row contact-grids mt-5">
+                        <div class="col-lg-7 contacts12-main">
+                                <div class="row input-grids">
+                                    <div class="col-sm-8">
+             
+										<input type="text" placeholder="Enter Youtube Video ID" name="url"  class="contact-input" required >
+									</div>
+
+											<button  class="btn btn-style mt-5" >&nbsp;Get Comments&nbsp;</button>
+								<br><br>
+							</form>
+						</div>
+												</div>
+																		</div>
+												<br><br>		<br><br>		<br><br>											
+
+
+
+
+
+
+
+{%include "footer.html" %}

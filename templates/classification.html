@@ -1,0 +1,42 @@
+
+
+{%include "aheader.html" %}
+
+<h3 class="title-style">Training and Testing </h3>
+
+			 {% if msg %}
+
+					<script>alert('Training and testing process completed !! ')</script>
+
+		    {% endif %}
+				
+				<table width="70%">
+				<tr>
+					<td>
+				<form action="lstm" method="post">
+                     <button class="btn btn-style mt-5">Initiate LSTM Algorithm</button>
+				</form>
+
+				<td>
+				<form action="bilstm" method="post">
+                     <button class="btn btn-style mt-5">Initiate Bi-LSTM Algorithm</button>
+				</form>
+<tr>
+					<td>
+				
+				<form action="gru" method="post">
+                     <button class="btn btn-style mt-5"> Initiate GRU Algorithm</button>
+				</form>
+	<td>
+				
+				<form action="rnn" method="post">
+                     <button class="btn btn-style mt-5"> Initiate RNN Algorithm</button>
+				</form>
+				</table>
+								
+
+
+
+
+
+{%include "footer.html" %}

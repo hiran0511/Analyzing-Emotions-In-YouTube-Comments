@@ -1,0 +1,25 @@
+{%include "uheader.html" %}
+ <h4>Video History</h2>
+
+<div class="container mt-5">
+    <div class="row">
+{%  for d in data %}
+			<div class="col-md-4 mb-4">
+                <div class="card">
+                    <a href="{{ url_for('historydetails', v_id=d[1]) }}"><img src="{{ d[4] }}" class="card-img-top" alt="Image "></a>
+                </div>
+            </div>
+
+			
+
+
+
+
+            {% if loop.index % 3 == 0 %}
+                </div><div class="row">
+            {% endif %}
+        {% endfor %}
+    </div>
+</div>
+
+{%include "footer.html" %}
